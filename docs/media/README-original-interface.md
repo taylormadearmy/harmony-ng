@@ -8,8 +8,8 @@ or Logitech image files. Screens and transitions come from the firmware renderer
 30 fps is an illustration setting, not a measured handset frame rate.
 
 Source: `taylormadearmy/harmony-ng`, branch `contrib/original-interface`, commit
-`fea20bb6`. Reproduce with `tools/remote_render/demo_original.py` on that branch.
+`bc1f62f2`. Reproduce with `tools/remote_render/demo_original.py` on that branch.
 Use a new, empty output directory.
 
-Package provenance is in `original-interface-demo-LICENSES.md`; the renderer
+Artwork attribution is in `original-interface-demo-LICENSES.md`; the renderer
 is covered by the repository's MIT license.
