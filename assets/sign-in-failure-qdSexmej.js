@@ -1,0 +1,1 @@
+import{Ca as e}from"./shared-DJIYcQOq.js";function t(t){switch(t.reason){case`invalid`:return e(`session.invalid`);case`locked`:return e(`session.locked`,{count:t.retryAfter});case`unreachable`:return e(`session.unreachable`);case`sso`:return e(`session.sso.${t.code}`);case`failed`:return e(`errors.generic`,{error:t.message})}}export{t};

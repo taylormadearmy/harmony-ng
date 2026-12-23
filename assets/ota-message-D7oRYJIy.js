@@ -1,0 +1,1 @@
+import{Ca as e,ma as t}from"./shared-DJIYcQOq.js";function n(n){switch(n.phase){case`preparing`:return e(`rf.ota_preparing`);case`sending`:return e(`rf.ota_sending`,{percent:n.percent,sent:t(n.sentKb),total:t(n.totalKb)});case`installing`:return e(`rf.ota_installing`);case`failed`:return e(`rf.ota_failed`,{error:n.error});default:return``}}export{n as t};
