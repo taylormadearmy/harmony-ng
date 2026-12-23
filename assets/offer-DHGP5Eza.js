@@ -1,0 +1,1 @@
+import{Ca as e}from"./shared-C4B6XjwI.js";function t(t){switch(t.kind){case`repair`:return e(t.incomplete?`update.repair_incomplete`:`update.repair`);case`update`:return e(t.releaseUrl?`update.bundle_only`:`update.available`,{version:t.version});case`nextMajor`:return e(`update.next_major`,{version:t.version})}}function n(e){window.open(e,`_blank`,`noopener`)}export{n,t};

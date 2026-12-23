@@ -1,0 +1,1 @@
+function e(e){return e.map(e=>({value:String(e.id),label:e.name}))}function t(e){return e.map((e,t)=>({value:String(t),label:e.transport?`${e.name} [${e.transport.toUpperCase()}]`:e.name}))}export{e as n,t};

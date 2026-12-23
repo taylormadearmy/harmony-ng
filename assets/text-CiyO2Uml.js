@@ -1,0 +1,1 @@
+function e(e){return new TextEncoder().encode(e).length}export{e as t};

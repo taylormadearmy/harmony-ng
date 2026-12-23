@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "Harmony Glass Lab",
+  "short_name": "Harmony Glass Lab",
+  "display": "standalone",
+  "background_color": "#06131f",
+  "theme_color": "#06131f",
+  "icons": [
+    {"src":"./192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

@@ -1,0 +1,1 @@
+import{Da as e,Do as t,Eo as n,To as r,do as i}from"./shared-C4B6XjwI.js";var a=`remote-layout`;function o(e){return e===`standard`||e===`split`}function s(e){let s=e.get(a),c=t(r(o(s)?s:`standard`));return{get preference(){return i(c)},setPreference(t){n(c,t,!0),e.set(a,t)}}}var c;function l(){return c??=s(e())}export{o as n,l as t};

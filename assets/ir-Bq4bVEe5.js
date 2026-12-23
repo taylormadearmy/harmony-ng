@@ -1,0 +1,1 @@
+function e(e,t,n={}){return e.post(`/api/ir-capture`,{enabled:t},n)}function t(e){return e.post(`/api/capture`,{timeout:10},{timeoutMs:2e4})}function n(e,t,n){return e.post(`/api/ir-test-learned`,{deviceId:t,keycode:n})}export{e as n,n as r,t};

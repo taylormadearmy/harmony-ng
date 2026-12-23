@@ -1,0 +1,1 @@
+import{dt as e}from"./shared-C4B6XjwI.js";var t=`(min-height: 480px)`,n=`(min-width: 1100px) and ${t}`,r=`(min-width: 840px) and ${t}`;function i(t){return typeof window.matchMedia==`function`?new e(t):{current:!1}}var a=()=>i(n),o=()=>i(r);export{a as n,o as t};

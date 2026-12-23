@@ -1,0 +1,1 @@
+function e(e){return e.get(`/api/settings`)}function t(e,t){return e.post(`/api/settings`,t)}export{t as n,e as t};

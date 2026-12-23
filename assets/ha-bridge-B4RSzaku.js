@@ -1,0 +1,1 @@
+function e(e){return e.get(`/api/ha-bridge`)}function t(e){return e.post(`/api/ha-bridge/forget`,{})}export{e as n,t};

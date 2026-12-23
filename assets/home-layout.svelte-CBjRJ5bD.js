@@ -1,0 +1,1 @@
+import{Da as e,Do as t,Eo as n,do as r}from"./shared-C4B6XjwI.js";var i=`home-layout`,a=t(void 0),o={get classic(){return(r(a)??e().get(i))===`classic`},select(t){(t===`standard`||t===`classic`)&&(n(a,t,!0),e().set(i,t))}};export{o as t};
